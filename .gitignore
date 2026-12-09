@@ -1,0 +1,12 @@
+build/
+out/
+.vs/
+.vscode/
+.cache/
+CMakeUserPresets.json
+bitchbot_data/
+vcpkg_installed/
+*.user
+*.suo
+*.log
+.DS_Store
